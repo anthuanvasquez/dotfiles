@@ -20,24 +20,26 @@ brew "zsh"
 brew "zsh-autosuggestions"
 brew "zsh-syntax-highlighting"
 brew "oh-my-posh"
-brew "atuin"                        # Shell history manager
-brew "zoxide"                       # Fast directory jumper
-brew "fzf"                          # Command-line fuzzy finder
-brew "eza"                          # Modern replacement for 'ls' command
-brew "btop"                         # Resource monitor alternative to 'htop'
-brew "ripgrep"                      # Fast search tool, alternative to 'grep'
-brew "fd"                           # Simple, fast and user-friendly alternative to 'find' command
-brew "bat"                          # Cat clone with syntax highlighting
-brew "dust"                         # Disk usage analyzer - alternative to 'du' command
-brew "sd"                           # Find and replace tool - alternative to 'sed' command
-brew "gh"                           # GitHub CLI
+brew "atuin"                   # Shell history manager
+brew "zoxide"                  # Fast directory jumper
+brew "fzf"                     # Command-line fuzzy finder
+brew "eza"                     # Modern replacement for 'ls' command
+brew "btop"                    # Resource monitor alternative to 'htop'
+brew "ripgrep"                 # Fast search tool, alternative to 'grep'
+brew "fd"                      # Simple, fast and user-friendly alternative to 'find' command
+brew "bat"                     # Cat clone with syntax highlighting
+brew "dust"                    # Disk usage analyzer - alternative to 'du' command
+brew "sd"                      # Find and replace tool - alternative to 'sed' command
+brew "gh"                      # GitHub CLI
 
 # Programming Languages & Version Managers
+brew "go"
+brew "php@8.6"
 brew "fnm"
 brew "bun"
-brew "go"
 brew "pyenv"
 brew "rbenv"
+brew "composer"
 brew "git-lfs"
 brew "git-delta"
 brew "colima"

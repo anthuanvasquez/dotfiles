@@ -36,6 +36,11 @@ if [[ -d "/opt/homebrew/opt/llvm/bin" ]]; then
     export PATH="/opt/homebrew/opt/llvm/bin:$PATH"
 fi
 
+# Composer
+if [[ -d "$HOME/.composer/vendor/bin" ]]; then
+    export PATH="$HOME/.composer/vendor/bin:$PATH"
+fi
+
 # BUN
 # bun completions
 [ -s "$HOME/.bun/_bun" ] && source "$HOME/.bun/_bun"
