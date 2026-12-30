@@ -7,7 +7,7 @@ Personal, automated, and modular configuration designed exclusively for **macOS*
 | Path | Purpose |
 | :--- | :--- |
 | `bin/` | Personal CLI tools automatically added to `$PATH`. |
-| `config/` | Static configuration files (Git configs, Eza theme, Oh-My-Posh themes, Rclone ignore). |
+| `config/` | Static configuration files (`antigravity`, `colima`, `copilot`, `espanso`, `eza`, `ghostty`, `git`, `oh-my-posh`, `rclone`). |
 | `lib/utils.sh` | Shared shell helper functions (`info`, `warn`, `error`, `success`). |
 | `modules/` | Modular runtime and app configurators (`1password`, `espanso`, `git`, `macos`, `node`, `python`, `rclone`, `ruby`, `vscode`). |
 | `shell/` | Modular Zsh configuration (`path.zsh`, `env.zsh`, `aliases.zsh`, `functions.zsh`, `macos_aliases.zsh`, `zshrc.zsh`). |
@@ -38,7 +38,7 @@ The `install.sh` orchestrator executes in a strict dependency order:
 2. **Homebrew & Brewfile** — Installs package manager and bundles all tools/casks.
 3. **Dotfiles & Shell (Zero Symlinks)** — Injects loader into `~/.zshrc` and configures Git `[include]`.
 4. **macOS System Defaults** — Applies Finder, Dock, and keyboard settings.
-5. **Runtime Modules** — Configures Node.js (`fnm`), Python (`pyenv`), Ruby (`rbenv`), Git LFS, and VS Code extensions.
+5. **Runtime Modules** — Configures 1Password CLI, Espanso, Git LFS, Node.js (`fnm`), Python (`pyenv`), Rclone, Ruby (`rbenv`), and VS Code settings/extensions.
 
 ## Zero-Symlinks Philosophy
 
