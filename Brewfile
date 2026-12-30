@@ -48,6 +48,9 @@ brew "docker-compose"
 brew "lazygit"
 brew "lazydocker"
 
+# AI Tools
+brew "opencode"
+
 # Utilities
 brew "rclone"
 brew "betterleaks"
@@ -63,6 +66,8 @@ cask "wakatime"
 
 # AI Tools
 cask "copilot-cli"
+cask "claude-code"
+cask "codex"
 cask "stablyai/orca/orca"
 
 # Productivity & Knowledge
